@@ -1,6 +1,6 @@
 {
- "collectedAt": "2026-12-25T12:40:48.899Z",
- "collectedAtText": "2026-12-25 21:40",
+ "collectedAt": "2026-12-26T12:41:05.910Z",
+ "collectedAtText": "2026-12-26 21:41",
  "blogId": "mongchaeng_living",
  "blogUrl": "https://blog.naver.com/mongchaeng_living",
  "blogName": "몽챙이의 집 꾸미기",
@@ -8,35 +8,35 @@
  "topicLabel": "리빙",
  "perDay": 2,
  "ntfyTopic": "mongchaeng-5tyx2z",
- "elapsedMs": 9408,
+ "elapsedMs": 9689,
  "errors": [],
  "summary": {
-  "publicCount": 81,
-  "queueCount": 12,
+  "publicCount": 83,
+  "queueCount": 10,
   "totalCount": 93,
-  "todayCv": 41,
-  "yesterdayCv": 41,
-  "todayVisitor": 38,
-  "buddyCount": 29,
+  "todayCv": 67,
+  "yesterdayCv": 54,
+  "todayVisitor": 59,
+  "buddyCount": 31,
   "citations": {
-   "cumulative": 45827,
-   "month": 20727,
+   "cumulative": 46342,
+   "month": 21242,
    "selectionPeriod": 0,
    "currentMonth": 12,
    "selectionPeriodMonth": 10
   },
-  "unansweredComments": 2,
-  "totalComments": 7,
+  "unansweredComments": 9,
+  "totalComments": 14,
   "v5Pending": 0,
   "probeFail": 0,
   "searchOff": 0,
-  "totalReadCount": 5514
+  "totalReadCount": 5589
  },
  "alerts": [
   {
    "level": "warn",
    "type": "comment",
-   "text": "미답변 댓글 2건"
+   "text": "미답변 댓글 9건"
   }
  ],
  "posts": [
@@ -100,7 +100,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224460319594",
    "openType": "2",
    "searchYn": true,
-   "readCount": 490,
+   "readCount": 492,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -316,7 +316,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224465625769",
    "openType": "2",
    "searchYn": true,
-   "readCount": 112,
+   "readCount": 113,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -460,7 +460,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224465638138",
    "openType": "2",
    "searchYn": true,
-   "readCount": 220,
+   "readCount": 227,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -484,7 +484,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224465640099",
    "openType": "2",
    "searchYn": true,
-   "readCount": 104,
+   "readCount": 105,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -604,7 +604,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224469950793",
    "openType": "2",
    "searchYn": true,
-   "readCount": 370,
+   "readCount": 374,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -676,7 +676,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224469956339",
    "openType": "2",
    "searchYn": true,
-   "readCount": 178,
+   "readCount": 182,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -724,7 +724,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224469959982",
    "openType": "2",
    "searchYn": true,
-   "readCount": 112,
+   "readCount": 113,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -868,7 +868,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224473958251",
    "openType": "2",
    "searchYn": true,
-   "readCount": 176,
+   "readCount": 180,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -892,7 +892,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224473960236",
    "openType": "2",
    "searchYn": true,
-   "readCount": 86,
+   "readCount": 87,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -940,7 +940,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224478728636",
    "openType": "2",
    "searchYn": true,
-   "readCount": 34,
+   "readCount": 35,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -1012,7 +1012,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224478734926",
    "openType": "2",
    "searchYn": true,
-   "readCount": 110,
+   "readCount": 112,
    "commentCount": 2,
    "unanswered": 0,
    "v5": true,
@@ -1156,7 +1156,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224483041287",
    "openType": "2",
    "searchYn": true,
-   "readCount": 80,
+   "readCount": 83,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -1228,7 +1228,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224483046820",
    "openType": "2",
    "searchYn": true,
-   "readCount": 71,
+   "readCount": 72,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -1300,7 +1300,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224487986080",
    "openType": "2",
    "searchYn": true,
-   "readCount": 19,
+   "readCount": 20,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -1348,7 +1348,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224487990246",
    "openType": "2",
    "searchYn": true,
-   "readCount": 128,
+   "readCount": 130,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -1396,7 +1396,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224487994451",
    "openType": "2",
    "searchYn": true,
-   "readCount": 48,
+   "readCount": 51,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -1420,7 +1420,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224487996399",
    "openType": "2",
    "searchYn": true,
-   "readCount": 51,
+   "readCount": 52,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -1468,7 +1468,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224492648024",
    "openType": "2",
    "searchYn": true,
-   "readCount": 134,
+   "readCount": 135,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -1492,7 +1492,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224492650213",
    "openType": "2",
    "searchYn": true,
-   "readCount": 15,
+   "readCount": 18,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -1516,7 +1516,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224492652289",
    "openType": "2",
    "searchYn": true,
-   "readCount": 42,
+   "readCount": 44,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -1540,7 +1540,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224492654465",
    "openType": "2",
    "searchYn": true,
-   "readCount": 73,
+   "readCount": 77,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -1612,7 +1612,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224519861605",
    "openType": "2",
    "searchYn": true,
-   "readCount": 14,
+   "readCount": 18,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -1636,7 +1636,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224519857881",
    "openType": "2",
    "searchYn": true,
-   "readCount": 0,
+   "readCount": 1,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -1660,9 +1660,9 @@
    "url": "https://blog.naver.com/mongchaeng_living/224519860248",
    "openType": "2",
    "searchYn": true,
-   "readCount": 6,
-   "commentCount": 0,
-   "unanswered": 0,
+   "readCount": 7,
+   "commentCount": 1,
+   "unanswered": 1,
    "v5": true,
    "internalLinks": 15,
    "imgs": 6,
@@ -1732,9 +1732,9 @@
    "url": "https://blog.naver.com/mongchaeng_living/224519865422",
    "openType": "2",
    "searchYn": true,
-   "readCount": 0,
-   "commentCount": 0,
-   "unanswered": 0,
+   "readCount": 1,
+   "commentCount": 1,
+   "unanswered": 1,
    "v5": true,
    "internalLinks": 15,
    "imgs": 6,
@@ -1780,9 +1780,9 @@
    "url": "https://blog.naver.com/mongchaeng_living/224519868035",
    "openType": "2",
    "searchYn": true,
-   "readCount": 1,
-   "commentCount": 0,
-   "unanswered": 0,
+   "readCount": 3,
+   "commentCount": 1,
+   "unanswered": 1,
    "v5": true,
    "internalLinks": 15,
    "imgs": 6,
@@ -1828,9 +1828,9 @@
    "url": "https://blog.naver.com/mongchaeng_living/224519870623",
    "openType": "2",
    "searchYn": true,
-   "readCount": 0,
-   "commentCount": 0,
-   "unanswered": 0,
+   "readCount": 1,
+   "commentCount": 1,
+   "unanswered": 1,
    "v5": true,
    "internalLinks": 15,
    "imgs": 6,
@@ -1852,7 +1852,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224519871973",
    "openType": "2",
    "searchYn": true,
-   "readCount": 7,
+   "readCount": 10,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -1876,7 +1876,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224519873284",
    "openType": "2",
    "searchYn": true,
-   "readCount": 5,
+   "readCount": 6,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -1900,9 +1900,9 @@
    "url": "https://blog.naver.com/mongchaeng_living/224524677868",
    "openType": "2",
    "searchYn": true,
-   "readCount": 2,
-   "commentCount": 0,
-   "unanswered": 0,
+   "readCount": 7,
+   "commentCount": 1,
+   "unanswered": 1,
    "v5": true,
    "internalLinks": 15,
    "imgs": 6,
@@ -1924,7 +1924,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224524679419",
    "openType": "2",
    "searchYn": true,
-   "readCount": 2,
+   "readCount": 5,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -1948,7 +1948,7 @@
    "url": "https://blog.naver.com/mongchaeng_living/224524680567",
    "openType": "2",
    "searchYn": true,
-   "readCount": 2,
+   "readCount": 4,
    "commentCount": 0,
    "unanswered": 0,
    "v5": true,
@@ -1988,43 +1988,49 @@
    "no": 82,
    "logNo": "224524682692",
    "title": "플랜테리어 겨울 창가 배치, 유리와 잎 사이부터 봐요",
-   "status": "예약",
+   "status": "공개",
    "game": "인테리어",
    "category": "우리집 인테리어",
    "keyword": "플랜테리어",
    "publishedText": "2026-12-26 08:40",
-   "postDate": 1798242000000,
    "url": "https://blog.naver.com/mongchaeng_living/224524682692",
-   "searchYn": null,
-   "readCount": 0,
-   "commentCount": 0,
-   "unanswered": 0,
-   "v5": false,
+   "openType": "2",
+   "searchYn": true,
+   "readCount": 2,
+   "commentCount": 2,
+   "unanswered": 2,
+   "v5": true,
+   "internalLinks": 15,
+   "imgs": 6,
    "relatedLinksPending": false,
    "priceUpdate": null,
    "rank": null,
-   "aiCited": false
+   "aiCited": false,
+   "mRank": null
   },
   {
    "no": 83,
    "logNo": "224524683805",
    "title": "식탁 벤치 길이, 상판보다 다리 안쪽 두 곳을 먼저 재요",
-   "status": "예약",
+   "status": "공개",
    "game": "가구",
    "category": "가구 고르는 법",
    "keyword": "식탁 벤치",
    "publishedText": "2026-12-26 20:30",
-   "postDate": 1798284600000,
    "url": "https://blog.naver.com/mongchaeng_living/224524683805",
-   "searchYn": null,
+   "openType": "2",
+   "searchYn": true,
    "readCount": 0,
    "commentCount": 0,
    "unanswered": 0,
-   "v5": false,
+   "v5": true,
+   "internalLinks": 15,
+   "imgs": 6,
    "relatedLinksPending": false,
    "priceUpdate": null,
    "rank": null,
-   "aiCited": false
+   "aiCited": false,
+   "mRank": null
   },
   {
    "no": 84,
@@ -2239,20 +2245,6 @@
  ],
  "queue": [
   {
-   "logNo": "224524682692",
-   "title": "플랜테리어 겨울 창가 배치, 유리와 잎 사이부터 봐요",
-   "postDate": 1798242000000,
-   "postDateText": "2026-12-26 08:40",
-   "addDate": 1797813710123
-  },
-  {
-   "logNo": "224524683805",
-   "title": "식탁 벤치 길이, 상판보다 다리 안쪽 두 곳을 먼저 재요",
-   "postDate": 1798284600000,
-   "postDateText": "2026-12-26 20:30",
-   "addDate": 1797813763926
-  },
-  {
    "logNo": "224524684913",
    "title": "벽지 색상 고르는 법, 견본 한 장을 세 시간대에 봐요",
    "postDate": 1798327200000,
@@ -2324,6 +2316,104 @@
   }
  ],
  "comments": [
+  {
+   "logNo": "224524682692",
+   "commentNo": "914390657580138502",
+   "parentCommentNo": "914390657580138502",
+   "replyLevel": 1,
+   "userName": "아란이",
+   "contents": "해 지고 커튼 닫을 때 화분 잎이 유리 쪽으로 기울어 있던 장면, 저희 집 창가도 오늘 밤 한번 봐야겠어요",
+   "regTime": "2026-12-26T18:31:01+0900",
+   "mine": false,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": true
+  },
+  {
+   "logNo": "224524682692",
+   "commentNo": "914356714722033704",
+   "parentCommentNo": "914356714722033704",
+   "replyLevel": 1,
+   "userName": "chung311",
+   "contents": "화분 위치를 낮의 햇빛만이 아니라 밤에 커튼을 닫았을 때까지 살펴보라는 점이 인상적이에요. 긴 잎이 찬 유리에 닿지 않는지도 확인해 봐야겠네요.",
+   "regTime": "2026-12-26T09:44:10+0900",
+   "mine": false,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": true
+  },
+  {
+   "logNo": "224524677868",
+   "commentNo": "914356503815651547",
+   "parentCommentNo": "914356503815651547",
+   "replyLevel": 1,
+   "userName": "chung311",
+   "contents": "건조대를 접었을 때가 아니라 날개를 펼친 상태로 동선을 확인하라는 점이 와닿네요. 배수구 덮개를 쉽게 들어 올릴 자리도 함께 남겨야겠어요.",
+   "regTime": "2026-12-26T09:40:53+0900",
+   "mine": false,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": true
+  },
+  {
+   "logNo": "224519868035",
+   "commentNo": "914356395317395491",
+   "parentCommentNo": "914356395317395491",
+   "replyLevel": 1,
+   "userName": "chung311",
+   "contents": "문을 여닫는 여러 지점에서 틈을 확인해야 한다는 설명이 눈에 들어왔어요. 매트 표면뿐 아니라 밑바닥 물기까지 살피는 것도 중요하겠네요.",
+   "regTime": "2026-12-26T09:39:13+0900",
+   "mine": false,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": true
+  },
+  {
+   "logNo": "224519870623",
+   "commentNo": "914356342569828442",
+   "parentCommentNo": "914356342569828442",
+   "replyLevel": 1,
+   "userName": "chung311",
+   "contents": "새 침구를 사기보다 갖고 있는 이불을 바탕으로 작은 면의 색이나 질감을 바꿔 보는 제안이 마음에 들어요. 밤에 치울 쿠션 자리까지 생각한 점도 실용적이네요.",
+   "regTime": "2026-12-26T09:38:24+0900",
+   "mine": false,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": true
+  },
+  {
+   "logNo": "224519865422",
+   "commentNo": "914356309636153512",
+   "parentCommentNo": "914356309636153512",
+   "replyLevel": 1,
+   "userName": "chung311",
+   "contents": "튀는 물과 바닥을 따라 흐르는 물을 따로 살펴보라는 설명이 이해하기 쉬웠어요. 수건과 슬리퍼 자리부터 돌아보는 방법도 좋네요.",
+   "regTime": "2026-12-26T09:37:52+0900",
+   "mine": false,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": true
+  },
+  {
+   "logNo": "224519860248",
+   "commentNo": "914356038331793535",
+   "parentCommentNo": "914356038331793535",
+   "replyLevel": 1,
+   "userName": "chung311",
+   "contents": "냉장고 문뿐 아니라 안쪽 서랍을 빼는 각도까지 살펴보라는 점이 유용하네요. 공간을 잴 때 의자를 당겨 앉는 자리도 함께 생각해 봐야겠어요.",
+   "regTime": "2026-12-26T09:33:39+0900",
+   "mine": false,
+   "replyCount": 0,
+   "deleted": false,
+   "secret": false,
+   "unanswered": true
+  },
   {
    "logNo": "224462394773",
    "commentNo": "914096045221216274",
@@ -2496,11 +2586,18 @@
  "stats": {
   "dailyCv": [
    {
+    "date": "2026-12-26",
+    "total": 67,
+    "friend": 1,
+    "follow": 0,
+    "etc": 66
+   },
+   {
     "date": "2026-12-25",
-    "total": 41,
+    "total": 54,
     "friend": 0,
     "follow": 0,
-    "etc": 41
+    "etc": 54
    },
    {
     "date": "2026-12-24",
@@ -2592,34 +2689,283 @@
     "friend": 0,
     "follow": 0,
     "etc": 71
-   },
-   {
-    "date": "2026-12-11",
-    "total": 70,
-    "friend": 0,
-    "follow": 0,
-    "etc": 70
    }
   ],
   "today": {
+   "date": "2026-12-26",
+   "utime": "2026-12-26T21:41:03",
+   "dashboard": {
+    "dailyComment": 7,
+    "dailyPlayCount": "0",
+    "dailyCv": 67,
+    "dailyLike": 8,
+    "dailyCommentUtime": "2026-12-26T21:41:03",
+    "dailyRelationDeltaUtime": "2026-12-26T21:41:03",
+    "dailyRelationDelta": 0,
+    "isToday": true,
+    "dailyLikeUtime": "2026-12-26T21:41:03",
+    "dailyCvUtime": "2026-12-26T21:41:03"
+   },
+   "dailyCv": [
+    {
+     "date": "2026-12-26",
+     "cv": 67
+    },
+    {
+     "date": "2026-12-25",
+     "cv": 54
+    },
+    {
+     "date": "2026-12-24",
+     "cv": 41
+    },
+    {
+     "date": "2026-12-23",
+     "cv": 45
+    },
+    {
+     "date": "2026-12-22",
+     "cv": 39
+    },
+    {
+     "date": "2026-12-21",
+     "cv": 58
+    },
+    {
+     "date": "2026-12-20",
+     "cv": 59
+    },
+    {
+     "date": "2026-12-19",
+     "cv": 35
+    },
+    {
+     "date": "2026-12-18",
+     "cv": 59
+    },
+    {
+     "date": "2026-12-17",
+     "cv": 46
+    },
+    {
+     "date": "2026-12-16",
+     "cv": 62
+    },
+    {
+     "date": "2026-12-15",
+     "cv": 61
+    },
+    {
+     "date": "2026-12-14",
+     "cv": 61
+    },
+    {
+     "date": "2026-12-13",
+     "cv": 76
+    },
+    {
+     "date": "2026-12-12",
+     "cv": 71
+    }
+   ],
+   "rankCv": [
+    {
+     "rank": 1,
+     "cv": 7,
+     "title": "커튼레일 설치 방법, 창틀 위 10~15cm 높이부터 정해요",
+     "logNo": "224465638138",
+     "createDate": "2026.11.09. 20:30"
+    },
+    {
+     "rank": 2,
+     "cv": 4,
+     "title": "2층침대 고르는 법, 난간 높이와 사다리부터 확인해요",
+     "logNo": "224469956339",
+     "createDate": "2026.11.14. 08:30"
+    },
+    {
+     "rank": 2,
+     "cv": 4,
+     "title": "저상형침대 장단점, 수납침대·일반 프레임과 높이로 비교해요",
+     "logNo": "224473958251",
+     "createDate": "2026.11.18. 08:10"
+    },
+    {
+     "rank": 2,
+     "cv": 4,
+     "title": "전선몰딩 붙이는 법, 안쪽 폭과 모서리 45도만 맞추면 돼요",
+     "logNo": "224492654465",
+     "createDate": "2026.12.03. 08:50"
+    },
+    {
+     "rank": 2,
+     "cv": 4,
+     "title": "협탁 높이와 폭 고르는 법, 침대 옆 두 곳부터 재세요",
+     "logNo": "224519861605",
+     "createDate": "2026.12.18. 08:20"
+    },
+    {
+     "rank": 6,
+     "cv": 3,
+     "title": "침대 머리 방향, 창문과 문 위치만 보면 쉽게 정해요",
+     "logNo": "224469950793",
+     "createDate": "2026.11.12. 20:40"
+    }
+   ],
+   "referer": [
+    {
+     "name": "네이버 통합검색_모바일",
+     "cv": 45,
+     "pct": 80.4
+    },
+    {
+     "name": "네이버 블로그_모바일",
+     "cv": 4,
+     "pct": 7.1
+    },
+    {
+     "name": "네이버 통합검색_PC",
+     "cv": 3,
+     "pct": 5.4
+    },
+    {
+     "name": "Daum_모바일",
+     "cv": 2,
+     "pct": 3.6
+    },
+    {
+     "name": "Google",
+     "cv": 1,
+     "pct": 1.8
+    },
+    {
+     "name": "네이버 블로그검색_모바일",
+     "cv": 1,
+     "pct": 1.8
+    }
+   ],
+   "searchQueries": [
+    {
+     "query": "어른2층침대",
+     "cv": 3,
+     "pct": 6.7
+    },
+    {
+     "query": "빌리 선반 추가",
+     "cv": 2,
+     "pct": 4.4
+    },
+    {
+     "query": "이케아 우토케르",
+     "cv": 2,
+     "pct": 4.4
+    },
+    {
+     "query": "커튼명장 설치방법",
+     "cv": 2,
+     "pct": 4.4
+    },
+    {
+     "query": "20cm폭 수납",
+     "cv": 1,
+     "pct": 2.2
+    },
+    {
+     "query": "35mm 슬랫 우드 블라인드",
+     "cv": 1,
+     "pct": 2.2
+    },
+    {
+     "query": "lx 원슬라이딩",
+     "cv": 1,
+     "pct": 2.2
+    },
+    {
+     "query": "가정용 현관매트",
+     "cv": 1,
+     "pct": 2.2
+    },
+    {
+     "query": "거실 커튼 봉 무타공",
+     "cv": 1,
+     "pct": 2.2
+    },
+    {
+     "query": "니트 묵은때 세탁법",
+     "cv": 1,
+     "pct": 2.2
+    },
+    {
+     "query": "단열벽지 10t",
+     "cv": 1,
+     "pct": 2.2
+    },
+    {
+     "query": "단열벽지 잘 안 붙음",
+     "cv": 1,
+     "pct": 2.2
+    },
+    {
+     "query": "락스 청소 환기시간",
+     "cv": 1,
+     "pct": 2.2
+    },
+    {
+     "query": "락스와세제사용법",
+     "cv": 1,
+     "pct": 2.2
+    },
+    {
+     "query": "멀티탭선 모서리 고정",
+     "cv": 1,
+     "pct": 2.2
+    },
+    {
+     "query": "모서리 45도",
+     "cv": 1,
+     "pct": 2.2
+    },
+    {
+     "query": "물 끓는소리 데시벨",
+     "cv": 1,
+     "pct": 2.2
+    },
+    {
+     "query": "북동 침대방향",
+     "cv": 1,
+     "pct": 2.2
+    },
+    {
+     "query": "빈백 충전제",
+     "cv": 1,
+     "pct": 2.2
+    },
+    {
+     "query": "써모스텀블러 식기세척기",
+     "cv": 1,
+     "pct": 2.2
+    }
+   ]
+  },
+  "yesterday": {
    "date": "2026-12-25",
-   "utime": "2026-12-25T21:40:46",
+   "utime": "2026-12-26T21:41:03",
    "dashboard": {
     "dailyComment": 0,
     "dailyPlayCount": "0",
-    "dailyCv": 41,
-    "dailyLike": 0,
-    "dailyCommentUtime": "2026-12-25T21:40:46",
-    "dailyRelationDeltaUtime": "2026-12-25T21:40:46",
+    "dailyCv": 54,
+    "dailyLike": 1,
+    "dailyCommentUtime": "2026-12-26T21:41:03",
+    "dailyRelationDeltaUtime": "2026-12-26T21:41:03",
     "dailyRelationDelta": 0,
-    "isToday": true,
-    "dailyLikeUtime": "2026-12-25T21:40:46",
-    "dailyCvUtime": "2026-12-25T21:40:46"
+    "isToday": false,
+    "dailyLikeUtime": "2026-12-26T21:41:03",
+    "dailyCvUtime": "2026-12-26T21:41:03"
    },
    "dailyCv": [
     {
      "date": "2026-12-25",
-     "cv": 41
+     "cv": 54
     },
     {
      "date": "2026-12-24",
@@ -2681,435 +3027,174 @@
    "rankCv": [
     {
      "rank": 1,
+     "cv": 5,
+     "title": "베란다 인테리어, 배수구와 빨래 자리부터 비워 두세요",
+     "logNo": "224524677868",
+     "createDate": "2026.12.24. 08:30"
+    },
+    {
+     "rank": 2,
      "cv": 3,
      "title": "문풍지 붙이는 법, 현관문·창문 틈 위치부터 확인해요",
      "logNo": "224465623688",
      "createDate": "2026.11.06. 08:30"
     },
     {
-     "rank": 1,
+     "rank": 2,
      "cv": 3,
      "title": "벽지 위 페인트 칠하기, 실크벽지는 젯소 1회부터 발라요",
      "logNo": "224465642169",
      "createDate": "2026.11.10. 20:50"
     },
     {
-     "rank": 1,
+     "rank": 2,
+     "cv": 3,
+     "title": "침대 머리 방향, 창문과 문 위치만 보면 쉽게 정해요",
+     "logNo": "224469950793",
+     "createDate": "2026.11.12. 20:40"
+    },
+    {
+     "rank": 2,
      "cv": 3,
      "title": "2층침대 고르는 법, 난간 높이와 사다리부터 확인해요",
      "logNo": "224469956339",
      "createDate": "2026.11.14. 08:30"
     },
     {
-     "rank": 1,
+     "rank": 2,
      "cv": 3,
      "title": "저상형침대 장단점, 수납침대·일반 프레임과 높이로 비교해요",
      "logNo": "224473958251",
      "createDate": "2026.11.18. 08:10"
-    },
-    {
-     "rank": 5,
-     "cv": 2,
-     "title": "침대 머리 방향, 창문과 문 위치만 보면 쉽게 정해요",
-     "logNo": "224469950793",
-     "createDate": "2026.11.12. 20:40"
-    },
-    {
-     "rank": 5,
-     "cv": 2,
-     "title": "세탁기 통세척 방법, 드럼·통돌이 모두 한 달에 한 번이면 돼요",
-     "logNo": "224469963559",
-     "createDate": "2026.11.16. 08:40"
     }
    ],
    "referer": [
     {
      "name": "네이버 통합검색_모바일",
-     "cv": 30,
-     "pct": 76.9
+     "cv": 37,
+     "pct": 75.5
+    },
+    {
+     "name": "네이버 블로그_모바일",
+     "cv": 6,
+     "pct": 12.2
     },
     {
      "name": "네이버 통합검색_PC",
      "cv": 4,
-     "pct": 10.3
-    },
-    {
-     "name": "네이버 블로그_모바일",
-     "cv": 3,
-     "pct": 7.7
+     "pct": 8.2
     },
     {
      "name": "Daum_PC",
      "cv": 1,
-     "pct": 2.6
+     "pct": 2
     },
     {
      "name": "Daum_모바일",
      "cv": 1,
-     "pct": 2.6
+     "pct": 2
     }
    ],
    "searchQueries": [
     {
+     "query": "에이스 라지킹 사이즈",
+     "cv": 2,
+     "pct": 5.4
+    },
+    {
      "query": "lx 중문 원슬라이딩 유리",
      "cv": 1,
-     "pct": 3.3
+     "pct": 2.7
     },
     {
      "query": "드럼세탁기 고수위",
      "cv": 1,
-     "pct": 3.3
+     "pct": 2.7
     },
     {
      "query": "몰딩 45도 자르는법",
      "cv": 1,
-     "pct": 3.3
+     "pct": 2.7
     },
     {
      "query": "물뿌려서붙이는시트지",
      "cv": 1,
-     "pct": 3.3
+     "pct": 2.7
     },
     {
      "query": "베란다 이케아",
      "cv": 1,
-     "pct": 3.3
+     "pct": 2.7
     },
     {
      "query": "빈백 충전제",
      "cv": 1,
-     "pct": 3.3
+     "pct": 2.7
     },
     {
      "query": "소파 테이블 높이 차이",
      "cv": 1,
-     "pct": 3.3
+     "pct": 2.7
+    },
+    {
+     "query": "수납깊이11",
+     "cv": 1,
+     "pct": 2.7
     },
     {
      "query": "스카치 문풍지 붙이는방법",
      "cv": 1,
-     "pct": 3.3
+     "pct": 2.7
     },
     {
      "query": "실외용 문풍지 붙이는법",
      "cv": 1,
-     "pct": 3.3
+     "pct": 2.7
     },
     {
      "query": "실크벽지 위에 시트지",
      "cv": 1,
-     "pct": 3.3
+     "pct": 2.7
     },
     {
      "query": "실크벽지위접착식폼벽지",
      "cv": 1,
-     "pct": 3.3
+     "pct": 2.7
     },
     {
      "query": "아이방 배치도",
      "cv": 1,
-     "pct": 3.3
+     "pct": 2.7
     },
     {
      "query": "예티 텀블러 차망",
      "cv": 1,
-     "pct": 3.3
+     "pct": 2.7
     },
     {
      "query": "옷장 500깊이",
      "cv": 1,
-     "pct": 3.3
+     "pct": 2.7
     },
     {
      "query": "요기보충전재",
      "cv": 1,
-     "pct": 3.3
+     "pct": 2.7
     },
     {
      "query": "우드블라인드 관리",
      "cv": 1,
-     "pct": 3.3
+     "pct": 2.7
     },
     {
      "query": "우토케르",
      "cv": 1,
-     "pct": 3.3
+     "pct": 2.7
     },
     {
      "query": "유한락스 곰팡이제거제 뿌리고 몇시간",
      "cv": 1,
-     "pct": 3.3
-    },
-    {
-     "query": "이케아방석",
-     "cv": 1,
-     "pct": 3.3
-    },
-    {
-     "query": "저상형 종류",
-     "cv": 1,
-     "pct": 3.3
-    }
-   ]
-  },
-  "yesterday": {
-   "date": "2026-12-24",
-   "utime": "2026-12-25T21:40:47",
-   "dashboard": {
-    "dailyComment": 0,
-    "dailyPlayCount": "0",
-    "dailyCv": 41,
-    "dailyLike": 0,
-    "dailyCommentUtime": "2026-12-25T21:40:47",
-    "dailyRelationDeltaUtime": "2026-12-25T21:40:47",
-    "dailyRelationDelta": 0,
-    "isToday": false,
-    "dailyLikeUtime": "2026-12-25T21:40:47",
-    "dailyCvUtime": "2026-12-25T21:40:47"
-   },
-   "dailyCv": [
-    {
-     "date": "2026-12-24",
-     "cv": 41
-    },
-    {
-     "date": "2026-12-23",
-     "cv": 45
-    },
-    {
-     "date": "2026-12-22",
-     "cv": 39
-    },
-    {
-     "date": "2026-12-21",
-     "cv": 58
-    },
-    {
-     "date": "2026-12-20",
-     "cv": 59
-    },
-    {
-     "date": "2026-12-19",
-     "cv": 35
-    },
-    {
-     "date": "2026-12-18",
-     "cv": 59
-    },
-    {
-     "date": "2026-12-17",
-     "cv": 46
-    },
-    {
-     "date": "2026-12-16",
-     "cv": 62
-    },
-    {
-     "date": "2026-12-15",
-     "cv": 61
-    },
-    {
-     "date": "2026-12-14",
-     "cv": 61
-    },
-    {
-     "date": "2026-12-13",
-     "cv": 76
-    },
-    {
-     "date": "2026-12-12",
-     "cv": 71
-    },
-    {
-     "date": "2026-12-11",
-     "cv": 70
-    },
-    {
-     "date": "2026-12-10",
-     "cv": 87
-    }
-   ],
-   "rankCv": [
-    {
-     "rank": 1,
-     "cv": 4,
-     "title": "식탁 사이즈 4인용 6인용 비교, 1인 60cm로 계산하면 쉬워요",
-     "logNo": "224462391385",
-     "createDate": "2026.11.04. 20:40"
-    },
-    {
-     "rank": 1,
-     "cv": 4,
-     "title": "침대 머리 방향, 창문과 문 위치만 보면 쉽게 정해요",
-     "logNo": "224469950793",
-     "createDate": "2026.11.12. 20:40"
-    },
-    {
-     "rank": 3,
-     "cv": 3,
-     "title": "암막 블라인드 고르는 법, 원단보다 빛샘 틈 3군데부터 봐요",
-     "logNo": "224483046820",
-     "createDate": "2026.11.26. 08:40"
-    },
-    {
-     "rank": 3,
-     "cv": 3,
-     "title": "빈백 고르는 법, 충전재 종류와 교체 시기부터 확인해요",
-     "logNo": "224487996399",
-     "createDate": "2026.11.30. 20:50"
-    },
-    {
-     "rank": 5,
-     "cv": 2,
-     "title": "서랍장 고르는 법, 레일과 762mm 벽 고정부터 확인해요",
-     "logNo": "224487983922",
-     "createDate": "2026.11.27. 20:40"
-    },
-    {
-     "rank": 5,
-     "cv": 2,
-     "title": "화장대 고르는 법, 상판 78cm와 거울 높이부터 정하면 쉬워요",
-     "logNo": "224487990246",
-     "createDate": "2026.11.29. 08:40"
-    }
-   ],
-   "referer": [
-    {
-     "name": "네이버 통합검색_모바일",
-     "cv": 20,
-     "pct": 51.3
-    },
-    {
-     "name": "네이버 통합검색_PC",
-     "cv": 9,
-     "pct": 23.1
-    },
-    {
-     "name": "Daum 검색_모바일",
-     "cv": 2,
-     "pct": 5.1
-    },
-    {
-     "name": "네이버 블로그검색_PC",
-     "cv": 2,
-     "pct": 5.1
-    },
-    {
-     "name": "네이버 블로그검색_모바일",
-     "cv": 2,
-     "pct": 5.1
-    },
-    {
-     "name": "Google",
-     "cv": 1,
-     "pct": 2.6
-    },
-    {
-     "name": "blogkw.co.kr",
-     "cv": 1,
-     "pct": 2.6
-    },
-    {
-     "name": "네이버 메인_모바일_홈판",
-     "cv": 1,
-     "pct": 2.6
-    },
-    {
-     "name": "네이버 블로그_모바일",
-     "cv": 1,
-     "pct": 2.6
-    }
-   ],
-   "searchQueries": [
-    {
-     "query": "빈백 버리는법",
-     "cv": 2,
-     "pct": 10
-    },
-    {
-     "query": "틈없는 블라인드",
-     "cv": 2,
-     "pct": 10
-    },
-    {
-     "query": "냉장고 곰팡이 청소하는방법",
-     "cv": 1,
-     "pct": 5
-    },
-    {
-     "query": "레일안보이는서랍장",
-     "cv": 1,
-     "pct": 5
-    },
-    {
-     "query": "모서리 바닥전선몰딩",
-     "cv": 1,
-     "pct": 5
-    },
-    {
-     "query": "몰드 3호 4호",
-     "cv": 1,
-     "pct": 5
-    },
-    {
-     "query": "문쪽으로 머리 방향",
-     "cv": 1,
-     "pct": 5
-    },
-    {
-     "query": "북동쪽 침대 머리",
-     "cv": 1,
-     "pct": 5
-    },
-    {
-     "query": "아이방 침대 책상 배치",
-     "cv": 1,
-     "pct": 5
-    },
-    {
-     "query": "암박커텐 건조기",
-     "cv": 1,
-     "pct": 5
-    },
-    {
-     "query": "우드블라인드 밖에서",
-     "cv": 1,
-     "pct": 5
-    },
-    {
-     "query": "이케아 화장대",
-     "cv": 1,
-     "pct": 5
-    },
-    {
-     "query": "좁은방 침대",
-     "cv": 1,
-     "pct": 5
-    },
-    {
-     "query": "침대머리를 어느쪽에 두고자는것이좋은가",
-     "cv": 1,
-     "pct": 5
-    },
-    {
-     "query": "크리스마스 리스 생화 재료",
-     "cv": 1,
-     "pct": 5
-    },
-    {
-     "query": "텀블러 식기세척기",
-     "cv": 1,
-     "pct": 5
-    },
-    {
-     "query": "향나무 리스만드는.방법",
-     "cv": 1,
-     "pct": 5
-    },
-    {
-     "query": "화장실 옆 침대",
-     "cv": 1,
-     "pct": 5
+     "pct": 2.7
     }
    ]
   }
@@ -3163,7 +3248,7 @@
    "role": "collect",
    "status": "active",
    "rrule": "DTSTART;TZID=Asia/Seoul:20261101T214000\nRRULE:FREQ=DAILY;BYHOUR=21;BYMINUTE=40",
-   "nextRunAt": "2026-12-26T12:40:00.000Z",
+   "nextRunAt": "2026-12-27T12:40:00.000Z",
    "last": null,
    "missed": false,
    "maxGapH": 24
@@ -3185,6 +3270,11 @@
     "commissionAmount": 0
    },
    "daily": [
+    {
+     "date": "2026-12-25",
+     "access": 0,
+     "sales": 0
+    },
     {
      "date": "2026-12-24",
      "access": 0,
@@ -3254,11 +3344,6 @@
      "date": "2026-12-11",
      "access": 0,
      "sales": 0
-    },
-    {
-     "date": "2026-12-10",
-     "access": 0,
-     "sales": 0
     }
    ],
    "products": [],
@@ -3267,23 +3352,23 @@
   "adpost": null,
   "mate": {
    "month": 12,
-   "count": 20727,
-   "day": 25,
+   "count": 21242,
+   "day": 26,
    "daysInMonth": 31,
-   "pace": 829,
-   "projected": 25701,
+   "pace": 817,
+   "projected": 25327,
    "ref": 120000,
    "selectionMonth": 2
   },
-  "at": "2026-12-25T12:40:48.899Z"
+  "at": "2026-12-26T12:41:05.910Z"
  },
  "loginOk": true,
  "preflight": "ok",
  "indexing": null,
  "perf": {
-  "at": "2026-12-25T12:40:48.938Z",
+  "at": "2026-12-26T12:41:05.939Z",
   "rpm7": null,
-  "logDays": 36,
+  "logDays": 37,
   "base7Date": "2026-12-18",
   "rows": [
    {
@@ -3292,10 +3377,10 @@
     "title": "전선몰딩 붙이는 법, 안쪽 폭과 모서리 45도만 맞추면 돼요",
     "game": "인테리어",
     "keyword": "전선몰딩",
-    "ageD": 23,
-    "views": 73,
-    "perDay": 3.2,
-    "v7": 23,
+    "ageD": 24,
+    "views": 77,
+    "perDay": 3.3,
+    "v7": 27,
     "v7src": "log",
     "est7": null,
     "mBest": null,
@@ -3310,10 +3395,10 @@
     "title": "커튼레일 설치 방법, 창틀 위 10~15cm 높이부터 정해요",
     "game": "인테리어",
     "keyword": "커튼레일 설치",
-    "ageD": 46,
-    "views": 220,
+    "ageD": 47,
+    "views": 227,
     "perDay": 4.8,
-    "v7": 16,
+    "v7": 23,
     "v7src": "log",
     "est7": null,
     "mBest": null,
@@ -3328,10 +3413,10 @@
     "title": "침대 머리 방향, 창문과 문 위치만 보면 쉽게 정해요",
     "game": "가구",
     "keyword": "침대 머리 방향",
-    "ageD": 43,
-    "views": 370,
-    "perDay": 8.6,
-    "v7": 16,
+    "ageD": 44,
+    "views": 374,
+    "perDay": 8.5,
+    "v7": 20,
     "v7src": "log",
     "est7": null,
     "mBest": null,
@@ -3346,10 +3431,10 @@
     "title": "화장대 고르는 법, 상판 78cm와 거울 높이부터 정하면 쉬워요",
     "game": "가구",
     "keyword": "화장대",
-    "ageD": 27,
-    "views": 128,
-    "perDay": 4.8,
-    "v7": 15,
+    "ageD": 28,
+    "views": 130,
+    "perDay": 4.7,
+    "v7": 17,
     "v7src": "log",
     "est7": null,
     "mBest": null,
@@ -3364,46 +3449,10 @@
     "title": "2층침대 고르는 법, 난간 높이와 사다리부터 확인해요",
     "game": "가구",
     "keyword": "2층침대",
-    "ageD": 42,
-    "views": 178,
+    "ageD": 43,
+    "views": 182,
     "perDay": 4.3,
-    "v7": 12,
-    "v7src": "log",
-    "est7": null,
-    "mBest": null,
-    "pcBlog": null,
-    "indexed": null,
-    "comments": 0,
-    "grade": "top"
-   },
-   {
-    "logNo": "224483046820",
-    "no": 50,
-    "title": "암막 블라인드 고르는 법, 원단보다 빛샘 틈 3군데부터 봐요",
-    "game": "인테리어",
-    "keyword": "암막 블라인드",
-    "ageD": 30,
-    "views": 71,
-    "perDay": 2.4,
-    "v7": 12,
-    "v7src": "log",
-    "est7": null,
-    "mBest": null,
-    "pcBlog": null,
-    "indexed": null,
-    "comments": 0,
-    "grade": "top"
-   },
-   {
-    "logNo": "224462391385",
-    "no": 8,
-    "title": "식탁 사이즈 4인용 6인용 비교, 1인 60cm로 계산하면 쉬워요",
-    "game": "가구",
-    "keyword": "식탁 사이즈",
-    "ageD": 51,
-    "views": 197,
-    "perDay": 3.9,
-    "v7": 11,
+    "v7": 16,
     "v7src": "log",
     "est7": null,
     "mBest": null,
@@ -3418,10 +3467,28 @@
     "title": "저상형침대 장단점, 수납침대·일반 프레임과 높이로 비교해요",
     "game": "가구",
     "keyword": "저상형침대",
-    "ageD": 38,
-    "views": 176,
+    "ageD": 39,
+    "views": 180,
     "perDay": 4.7,
-    "v7": 11,
+    "v7": 15,
+    "v7src": "log",
+    "est7": null,
+    "mBest": null,
+    "pcBlog": null,
+    "indexed": null,
+    "comments": 0,
+    "grade": "top"
+   },
+   {
+    "logNo": "224519861605",
+    "no": 66,
+    "title": "협탁 높이와 폭 고르는 법, 침대 옆 두 곳부터 재세요",
+    "game": "가구",
+    "keyword": "협탁",
+    "ageD": 9,
+    "views": 18,
+    "perDay": 2.1,
+    "v7": 14,
     "v7src": "log",
     "est7": null,
     "mBest": null,
@@ -3436,10 +3503,10 @@
     "title": "중문 종류 비교, 3연동·원슬라이딩·스윙 차이부터 알아봐요",
     "game": "인테리어",
     "keyword": "중문 종류",
-    "ageD": 34,
-    "views": 110,
+    "ageD": 35,
+    "views": 112,
     "perDay": 3.2,
-    "v7": 11,
+    "v7": 13,
     "v7src": "log",
     "est7": null,
     "mBest": null,
@@ -3449,15 +3516,15 @@
     "grade": "top"
    },
    {
-    "logNo": "224519861605",
-    "no": 66,
-    "title": "협탁 높이와 폭 고르는 법, 침대 옆 두 곳부터 재세요",
-    "game": "가구",
-    "keyword": "협탁",
-    "ageD": 8,
-    "views": 14,
-    "perDay": 1.9,
-    "v7": 10,
+    "logNo": "224483046820",
+    "no": 50,
+    "title": "암막 블라인드 고르는 법, 원단보다 빛샘 틈 3군데부터 봐요",
+    "game": "인테리어",
+    "keyword": "암막 블라인드",
+    "ageD": 31,
+    "views": 72,
+    "perDay": 2.4,
+    "v7": 13,
     "v7src": "log",
     "est7": null,
     "mBest": null,
@@ -3467,15 +3534,15 @@
     "grade": "top"
    },
    {
-    "logNo": "224473960236",
-    "no": 36,
-    "title": "커튼 세탁법, 암막커튼은 30도 이하로 빨고 건조기는 빼요",
-    "game": "살림",
-    "keyword": "커튼 세탁",
-    "ageD": 37,
-    "views": 86,
-    "perDay": 2.4,
-    "v7": 9,
+    "logNo": "224462391385",
+    "no": 8,
+    "title": "식탁 사이즈 4인용 6인용 비교, 1인 60cm로 계산하면 쉬워요",
+    "game": "가구",
+    "keyword": "식탁 사이즈",
+    "ageD": 52,
+    "views": 197,
+    "perDay": 3.8,
+    "v7": 11,
     "v7src": "log",
     "est7": null,
     "mBest": null,
@@ -3490,9 +3557,99 @@
     "title": "화장실 청소 방법, 환기부터 손 씻기까지 5단계로 끝내요",
     "game": "살림",
     "keyword": "화장실 청소",
-    "ageD": 23,
-    "views": 42,
+    "ageD": 24,
+    "views": 44,
     "perDay": 1.8,
+    "v7": 11,
+    "v7src": "log",
+    "est7": null,
+    "mBest": null,
+    "pcBlog": null,
+    "indexed": null,
+    "comments": 0,
+    "grade": "top"
+   },
+   {
+    "logNo": "224473960236",
+    "no": 36,
+    "title": "커튼 세탁법, 암막커튼은 30도 이하로 빨고 건조기는 빼요",
+    "game": "살림",
+    "keyword": "커튼 세탁",
+    "ageD": 38,
+    "views": 87,
+    "perDay": 2.3,
+    "v7": 10,
+    "v7src": "log",
+    "est7": null,
+    "mBest": null,
+    "pcBlog": null,
+    "indexed": null,
+    "comments": 0,
+    "grade": "top"
+   },
+   {
+    "logNo": "224483041287",
+    "no": 47,
+    "title": "단열벽지 효과, 두께 5mm와 붙일 벽부터 정하면 실패가 적어요",
+    "game": "인테리어",
+    "keyword": "단열벽지",
+    "ageD": 33,
+    "views": 83,
+    "perDay": 2.6,
+    "v7": 10,
+    "v7src": "log",
+    "est7": null,
+    "mBest": null,
+    "pcBlog": null,
+    "indexed": null,
+    "comments": 0,
+    "grade": "top"
+   },
+   {
+    "logNo": "224519871973",
+    "no": 76,
+    "title": "책장 깊이와 선반 높이, 집에 있는 책 3권부터 재요",
+    "game": "가구",
+    "keyword": "책장",
+    "ageD": 4,
+    "views": 10,
+    "perDay": 2.8,
+    "v7": 10,
+    "v7src": "new",
+    "est7": null,
+    "mBest": null,
+    "pcBlog": null,
+    "indexed": null,
+    "comments": 0,
+    "grade": "top"
+   },
+   {
+    "logNo": "224460319594",
+    "no": 3,
+    "title": "침대 사이즈 종류, 슈퍼싱글 110cm부터 라지킹까지 비교해요",
+    "game": "가구",
+    "keyword": "침대 사이즈 종류",
+    "ageD": 55,
+    "views": 492,
+    "perDay": 9,
+    "v7": 9,
+    "v7src": "log",
+    "est7": null,
+    "mBest": null,
+    "pcBlog": null,
+    "indexed": null,
+    "comments": 0,
+    "grade": "top"
+   },
+   {
+    "logNo": "224487996399",
+    "no": 58,
+    "title": "빈백 고르는 법, 충전재 종류와 교체 시기부터 확인해요",
+    "game": "가구",
+    "keyword": "빈백",
+    "ageD": 26,
+    "views": 52,
+    "perDay": 2,
     "v7": 9,
     "v7src": "log",
     "est7": null,
@@ -3508,9 +3665,9 @@
     "title": "소파 테이블 높이와 사이즈, 방석과 통로 두 곳에서 재요",
     "game": "가구",
     "keyword": "소파 테이블",
-    "ageD": 5,
+    "ageD": 6,
     "views": 9,
-    "perDay": 2,
+    "perDay": 1.6,
     "v7": 9,
     "v7src": "new",
     "est7": null,
@@ -3521,14 +3678,14 @@
     "grade": "top"
    },
    {
-    "logNo": "224487996399",
-    "no": 58,
-    "title": "빈백 고르는 법, 충전재 종류와 교체 시기부터 확인해요",
-    "game": "가구",
-    "keyword": "빈백",
-    "ageD": 25,
+    "logNo": "224487994451",
+    "no": 57,
+    "title": "우드블라인드 장단점, 습기 많은 창만 피하면 오래 써요",
+    "game": "인테리어",
+    "keyword": "우드블라인드",
+    "ageD": 27,
     "views": 51,
-    "perDay": 2,
+    "perDay": 1.9,
     "v7": 8,
     "v7src": "log",
     "est7": null,
@@ -3536,43 +3693,7 @@
     "pcBlog": null,
     "indexed": null,
     "comments": 0,
-    "grade": "top"
-   },
-   {
-    "logNo": "224460319594",
-    "no": 3,
-    "title": "침대 사이즈 종류, 슈퍼싱글 110cm부터 라지킹까지 비교해요",
-    "game": "가구",
-    "keyword": "침대 사이즈 종류",
-    "ageD": 54,
-    "views": 490,
-    "perDay": 9.2,
-    "v7": 7,
-    "v7src": "log",
-    "est7": null,
-    "mBest": null,
-    "pcBlog": null,
-    "indexed": null,
-    "comments": 0,
-    "grade": "top"
-   },
-   {
-    "logNo": "224483041287",
-    "no": 47,
-    "title": "단열벽지 효과, 두께 5mm와 붙일 벽부터 정하면 실패가 적어요",
-    "game": "인테리어",
-    "keyword": "단열벽지",
-    "ageD": 32,
-    "views": 80,
-    "perDay": 2.5,
-    "v7": 7,
-    "v7src": "log",
-    "est7": null,
-    "mBest": null,
-    "pcBlog": null,
-    "indexed": null,
-    "comments": 0,
-    "grade": "top"
+    "grade": "mid"
    },
    {
     "logNo": "224492648024",
@@ -3580,9 +3701,27 @@
     "title": "크리스마스 리스 만들기, 링 지름 40cm부터 정하면 재료가 쉬워요",
     "game": "인테리어",
     "keyword": "크리스마스 리스",
-    "ageD": 24,
-    "views": 134,
-    "perDay": 5.6,
+    "ageD": 25,
+    "views": 135,
+    "perDay": 5.4,
+    "v7": 8,
+    "v7src": "log",
+    "est7": null,
+    "mBest": null,
+    "pcBlog": null,
+    "indexed": null,
+    "comments": 0,
+    "grade": "mid"
+   },
+   {
+    "logNo": "224469959982",
+    "no": 29,
+    "title": "블라인드 설치 방법, 창틀 안쪽인지 바깥쪽인지부터 정해요",
+    "game": "인테리어",
+    "keyword": "블라인드 설치 방법",
+    "ageD": 42,
+    "views": 113,
+    "perDay": 2.7,
     "v7": 7,
     "v7src": "log",
     "est7": null,
@@ -3593,14 +3732,32 @@
     "grade": "mid"
    },
    {
+    "logNo": "224519860248",
+    "no": 68,
+    "title": "주방 인테리어, 냉장고부터 식탁까지 동선 3곳을 재 봐요",
+    "game": "인테리어",
+    "keyword": "주방 인테리어",
+    "ageD": 8,
+    "views": 7,
+    "perDay": 0.9,
+    "v7": 7,
+    "v7src": "avg",
+    "est7": null,
+    "mBest": null,
+    "pcBlog": null,
+    "indexed": null,
+    "comments": 1,
+    "grade": "mid"
+   },
+   {
     "logNo": "224519864169",
     "no": 70,
     "title": "거실장 폭과 하중 고르는 법, TV 받침 두 곳을 재세요",
     "game": "가구",
     "keyword": "거실장",
-    "ageD": 6,
+    "ageD": 7,
     "views": 7,
-    "perDay": 1.3,
+    "perDay": 1.1,
     "v7": 7,
     "v7src": "new",
     "est7": null,
@@ -3611,11 +3768,11 @@
     "grade": "mid"
    },
    {
-    "logNo": "224519871973",
-    "no": 76,
-    "title": "책장 깊이와 선반 높이, 집에 있는 책 3권부터 재요",
-    "game": "가구",
-    "keyword": "책장",
+    "logNo": "224524677868",
+    "no": 78,
+    "title": "베란다 인테리어, 배수구와 빨래 자리부터 비워 두세요",
+    "game": "인테리어",
+    "keyword": "베란다 인테리어",
     "ageD": 3,
     "views": 7,
     "perDay": 2.7,
@@ -3625,7 +3782,7 @@
     "mBest": null,
     "pcBlog": null,
     "indexed": null,
-    "comments": 0,
+    "comments": 1,
     "grade": "mid"
    },
    {
@@ -3634,7 +3791,7 @@
     "title": "책상 높이 기준 60~70cm, 의자와 차이부터 맞추면 편해요",
     "game": "가구",
     "keyword": "책상 높이",
-    "ageD": 47,
+    "ageD": 48,
     "views": 195,
     "perDay": 4.1,
     "v7": 6,
@@ -3652,27 +3809,9 @@
     "title": "벽지 위 페인트 칠하기, 실크벽지는 젯소 1회부터 발라요",
     "game": "인테리어",
     "keyword": "벽지 위 페인트",
-    "ageD": 45,
+    "ageD": 46,
     "views": 133,
-    "perDay": 3,
-    "v7": 6,
-    "v7src": "log",
-    "est7": null,
-    "mBest": null,
-    "pcBlog": null,
-    "indexed": null,
-    "comments": 0,
-    "grade": "mid"
-   },
-   {
-    "logNo": "224469959982",
-    "no": 29,
-    "title": "블라인드 설치 방법, 창틀 안쪽인지 바깥쪽인지부터 정해요",
-    "game": "인테리어",
-    "keyword": "블라인드 설치 방법",
-    "ageD": 41,
-    "views": 112,
-    "perDay": 2.8,
+    "perDay": 2.9,
     "v7": 6,
     "v7src": "log",
     "est7": null,
@@ -3688,9 +3827,9 @@
     "title": "식탁의자 높이, 상판 아래와 25~30cm 차이만 맞추면 편해요",
     "game": "가구",
     "keyword": "식탁의자 높이",
-    "ageD": 31,
+    "ageD": 32,
     "views": 55,
-    "perDay": 1.8,
+    "perDay": 1.7,
     "v7": 6,
     "v7src": "log",
     "est7": null,
@@ -3701,14 +3840,14 @@
     "grade": "mid"
    },
    {
-    "logNo": "224519860248",
-    "no": 68,
-    "title": "주방 인테리어, 냉장고부터 식탁까지 동선 3곳을 재 봐요",
-    "game": "인테리어",
-    "keyword": "주방 인테리어",
-    "ageD": 7,
+    "logNo": "224519873284",
+    "no": 77,
+    "title": "텀블러 세척, 패킹 분리부터 식기세척기 표시까지 확인해요",
+    "game": "살림",
+    "keyword": "텀블러 세척",
+    "ageD": 3,
     "views": 6,
-    "perDay": 0.9,
+    "perDay": 2,
     "v7": 6,
     "v7src": "new",
     "est7": null,
@@ -3724,7 +3863,7 @@
     "title": "원룸 좁은 방 가구 배치, 침대 옆 50cm만 남겨도 덜 답답해요",
     "game": "가구",
     "keyword": "좁은 방 가구 배치",
-    "ageD": 50,
+    "ageD": 51,
     "views": 106,
     "perDay": 2.1,
     "v7": 5,
@@ -3742,9 +3881,27 @@
     "title": "서랍장 고르는 법, 레일과 762mm 벽 고정부터 확인해요",
     "game": "가구",
     "keyword": "서랍장",
-    "ageD": 28,
+    "ageD": 29,
     "views": 50,
-    "perDay": 1.8,
+    "perDay": 1.7,
+    "v7": 5,
+    "v7src": "log",
+    "est7": null,
+    "mBest": null,
+    "pcBlog": null,
+    "indexed": null,
+    "comments": 0,
+    "grade": "mid"
+   },
+   {
+    "logNo": "224487986080",
+    "no": 53,
+    "title": "니트 세탁법, 30도 이하 물에서 20분 안에 끝내면 돼요",
+    "game": "살림",
+    "keyword": "니트 세탁",
+    "ageD": 29,
+    "views": 20,
+    "perDay": 0.7,
     "v7": 5,
     "v7src": "log",
     "est7": null,
@@ -3760,7 +3917,7 @@
     "title": "냉장고 청소방법, 선반은 실온에 두었다가 중성세제로 닦아요",
     "game": "살림",
     "keyword": "냉장고 청소",
-    "ageD": 26,
+    "ageD": 27,
     "views": 37,
     "perDay": 1.4,
     "v7": 5,
@@ -3773,29 +3930,11 @@
     "grade": "mid"
    },
    {
-    "logNo": "224487994451",
-    "no": 57,
-    "title": "우드블라인드 장단점, 습기 많은 창만 피하면 오래 써요",
+    "logNo": "224524679419",
+    "no": 79,
+    "title": "커튼봉 고르는 법, 창 폭과 링 안쪽 지름을 따로 재요",
     "game": "인테리어",
-    "keyword": "우드블라인드",
-    "ageD": 26,
-    "views": 48,
-    "perDay": 1.9,
-    "v7": 5,
-    "v7src": "log",
-    "est7": null,
-    "mBest": null,
-    "pcBlog": null,
-    "indexed": null,
-    "comments": 0,
-    "grade": "mid"
-   },
-   {
-    "logNo": "224519873284",
-    "no": 77,
-    "title": "텀블러 세척, 패킹 분리부터 식기세척기 표시까지 확인해요",
-    "game": "살림",
-    "keyword": "텀블러 세척",
+    "keyword": "커튼봉 (구매형)",
     "ageD": 2,
     "views": 5,
     "perDay": 2.4,
@@ -3814,63 +3953,9 @@
     "title": "문풍지 붙이는 법, 현관문·창문 틈 위치부터 확인해요",
     "game": "인테리어",
     "keyword": "문풍지 붙이는 법",
-    "ageD": 50,
+    "ageD": 51,
     "views": 52,
     "perDay": 1,
-    "v7": 4,
-    "v7src": "log",
-    "est7": null,
-    "mBest": null,
-    "pcBlog": null,
-    "indexed": null,
-    "comments": 0,
-    "grade": "mid"
-   },
-   {
-    "logNo": "224478741326",
-    "no": 44,
-    "title": "창문 시트지 붙이는 법, 사방 2.5cm 크게 잘라 물 시공해요",
-    "game": "인테리어",
-    "keyword": "창문 시트지",
-    "ageD": 33,
-    "views": 67,
-    "perDay": 2.1,
-    "v7": 4,
-    "v7src": "log",
-    "est7": null,
-    "mBest": null,
-    "pcBlog": null,
-    "indexed": null,
-    "comments": 0,
-    "grade": "mid"
-   },
-   {
-    "logNo": "224487981813",
-    "no": 51,
-    "title": "현관 인테리어, 좁은 현관은 거울·조명·신발장 3가지만 바꿔요",
-    "game": "인테리어",
-    "keyword": "현관 인테리어",
-    "ageD": 29,
-    "views": 66,
-    "perDay": 2.3,
-    "v7": 4,
-    "v7src": "log",
-    "est7": null,
-    "mBest": null,
-    "pcBlog": null,
-    "indexed": null,
-    "comments": 0,
-    "grade": "mid"
-   },
-   {
-    "logNo": "224487986080",
-    "no": 53,
-    "title": "니트 세탁법, 30도 이하 물에서 20분 안에 끝내면 돼요",
-    "game": "살림",
-    "keyword": "니트 세탁",
-    "ageD": 28,
-    "views": 19,
-    "perDay": 0.7,
     "v7": 4,
     "v7src": "log",
     "est7": null,
@@ -3886,8 +3971,98 @@
     "title": "매트리스 종류 비교, 본넬·포켓·폼 차이만 알면 쉬워요",
     "game": "가구",
     "keyword": "매트리스 종류",
-    "ageD": 49,
-    "views": 112,
+    "ageD": 50,
+    "views": 113,
+    "perDay": 2.3,
+    "v7": 4,
+    "v7src": "log",
+    "est7": null,
+    "mBest": null,
+    "pcBlog": null,
+    "indexed": null,
+    "comments": 0,
+    "grade": "mid"
+   },
+   {
+    "logNo": "224478741326",
+    "no": 44,
+    "title": "창문 시트지 붙이는 법, 사방 2.5cm 크게 잘라 물 시공해요",
+    "game": "인테리어",
+    "keyword": "창문 시트지",
+    "ageD": 34,
+    "views": 67,
+    "perDay": 2,
+    "v7": 4,
+    "v7src": "log",
+    "est7": null,
+    "mBest": null,
+    "pcBlog": null,
+    "indexed": null,
+    "comments": 0,
+    "grade": "mid"
+   },
+   {
+    "logNo": "224487981813",
+    "no": 51,
+    "title": "현관 인테리어, 좁은 현관은 거울·조명·신발장 3가지만 바꿔요",
+    "game": "인테리어",
+    "keyword": "현관 인테리어",
+    "ageD": 30,
+    "views": 66,
+    "perDay": 2.2,
+    "v7": 4,
+    "v7src": "log",
+    "est7": null,
+    "mBest": null,
+    "pcBlog": null,
+    "indexed": null,
+    "comments": 0,
+    "grade": "mid"
+   },
+   {
+    "logNo": "224492650213",
+    "no": 61,
+    "title": "수납장 고르는 법, 깊이와 틈새 폭부터 재면 실패가 줄어요",
+    "game": "가구",
+    "keyword": "수납장",
+    "ageD": 25,
+    "views": 18,
+    "perDay": 0.7,
+    "v7": 4,
+    "v7src": "log",
+    "est7": null,
+    "mBest": null,
+    "pcBlog": null,
+    "indexed": null,
+    "comments": 0,
+    "grade": "mid"
+   },
+   {
+    "logNo": "224524680567",
+    "no": 80,
+    "title": "옷장 깊이 500과 600, 옷걸이 어깨와 문 안쪽부터 재요",
+    "game": "가구",
+    "keyword": "옷장 깊이",
+    "ageD": 2,
+    "views": 4,
+    "perDay": 2.6,
+    "v7": 4,
+    "v7src": "new",
+    "est7": null,
+    "mBest": null,
+    "pcBlog": null,
+    "indexed": null,
+    "comments": 0,
+    "grade": "mid"
+   },
+   {
+    "logNo": "224465640099",
+    "no": 19,
+    "title": "아이방 가구 배치, 책상은 창문 옆에 두면 좋은 이유 4가지",
+    "game": "가구",
+    "keyword": "아이방 가구 배치",
+    "ageD": 47,
+    "views": 105,
     "perDay": 2.3,
     "v7": 3,
     "v7src": "log",
@@ -3904,7 +4079,7 @@
     "title": "러그 세탁법, 세탁기에 넣어도 되는 기준은 라벨 한 줄이에요",
     "game": "살림",
     "keyword": "러그 세탁",
-    "ageD": 45,
+    "ageD": 46,
     "views": 94,
     "perDay": 2.1,
     "v7": 3,
@@ -3922,9 +4097,9 @@
     "title": "세탁기 통세척 방법, 드럼·통돌이 모두 한 달에 한 번이면 돼요",
     "game": "살림",
     "keyword": "세탁기 통세척",
-    "ageD": 40,
+    "ageD": 41,
     "views": 113,
-    "perDay": 2.9,
+    "perDay": 2.8,
     "v7": 3,
     "v7src": "log",
     "est7": null,
@@ -3940,9 +4115,9 @@
     "title": "붙이는 벽지 셀프 시공, 위에서 아래로 밀면 기포가 덜 생겨요",
     "game": "인테리어",
     "keyword": "붙이는 벽지",
-    "ageD": 36,
+    "ageD": 37,
     "views": 49,
-    "perDay": 1.4,
+    "perDay": 1.3,
     "v7": 3,
     "v7src": "log",
     "est7": null,
@@ -3953,32 +4128,32 @@
     "grade": "mid"
    },
    {
+    "logNo": "224519868035",
+    "no": 73,
+    "title": "현관 매트 두께, 문 아래 틈과 젖은 신발 자리부터 재요",
+    "game": "인테리어",
+    "keyword": "현관 매트",
+    "ageD": 5,
+    "views": 3,
+    "perDay": 0.6,
+    "v7": 3,
+    "v7src": "new",
+    "est7": null,
+    "mBest": null,
+    "pcBlog": null,
+    "indexed": null,
+    "comments": 1,
+    "grade": "mid"
+   },
+   {
     "logNo": "224460324162",
     "no": 6,
     "title": "대형폐기물 신고로 가구 버리는 방법, 스티커까지 3단계예요",
     "game": "살림",
     "keyword": "가구 버리는 방법",
-    "ageD": 52,
+    "ageD": 53,
     "views": 84,
     "perDay": 1.6,
-    "v7": 2,
-    "v7src": "log",
-    "est7": null,
-    "mBest": null,
-    "pcBlog": null,
-    "indexed": null,
-    "comments": 0,
-    "grade": "mid"
-   },
-   {
-    "logNo": "224465640099",
-    "no": 19,
-    "title": "아이방 가구 배치, 책상은 창문 옆에 두면 좋은 이유 4가지",
-    "game": "가구",
-    "keyword": "아이방 가구 배치",
-    "ageD": 46,
-    "views": 104,
-    "perDay": 2.3,
     "v7": 2,
     "v7src": "log",
     "est7": null,
@@ -3994,7 +4169,7 @@
     "title": "1인 소파 고르는 법, 좌석 높이 40~45cm부터 확인해요",
     "game": "가구",
     "keyword": "1인 소파",
-    "ageD": 34,
+    "ageD": 35,
     "views": 82,
     "perDay": 2.4,
     "v7": 2,
@@ -4012,9 +4187,9 @@
     "title": "소파 커버 사이즈 재는 법, 3군데만 재면 딱 맞아요",
     "game": "가구",
     "keyword": "소파 커버",
-    "ageD": 32,
+    "ageD": 33,
     "views": 60,
-    "perDay": 1.9,
+    "perDay": 1.8,
     "v7": 2,
     "v7src": "log",
     "est7": null,
@@ -4030,7 +4205,7 @@
     "title": "방한커튼 고르는 법, 봉 길이와 바닥까지 2곳만 재면 돼요",
     "game": "인테리어",
     "keyword": "방한커튼 (구매형)",
-    "ageD": 31,
+    "ageD": 32,
     "views": 18,
     "perDay": 0.6,
     "v7": 2,
@@ -4048,7 +4223,7 @@
     "title": "무드등 고르는 법, 침실은 2700K 전구색과 밝기 조절부터 봐요",
     "game": "인테리어",
     "keyword": "무드등",
-    "ageD": 27,
+    "ageD": 28,
     "views": 28,
     "perDay": 1,
     "v7": 2,
@@ -4066,9 +4241,9 @@
     "title": "이사 청소 견적 비교, 포함·제외·추가 3칸으로 나눠요",
     "game": "살림",
     "keyword": "이사 청소",
-    "ageD": 4,
+    "ageD": 5,
     "views": 2,
-    "perDay": 0.6,
+    "perDay": 0.4,
     "v7": 2,
     "v7src": "new",
     "est7": null,
@@ -4079,47 +4254,11 @@
     "grade": "mid"
    },
    {
-    "logNo": "224524677868",
-    "no": 78,
-    "title": "베란다 인테리어, 배수구와 빨래 자리부터 비워 두세요",
+    "logNo": "224524682692",
+    "no": 82,
+    "title": "플랜테리어 겨울 창가 배치, 유리와 잎 사이부터 봐요",
     "game": "인테리어",
-    "keyword": "베란다 인테리어",
-    "ageD": 2,
-    "views": 2,
-    "perDay": 1.3,
-    "v7": 2,
-    "v7src": "new",
-    "est7": null,
-    "mBest": null,
-    "pcBlog": null,
-    "indexed": null,
-    "comments": 0,
-    "grade": "mid"
-   },
-   {
-    "logNo": "224524679419",
-    "no": 79,
-    "title": "커튼봉 고르는 법, 창 폭과 링 안쪽 지름을 따로 재요",
-    "game": "인테리어",
-    "keyword": "커튼봉 (구매형)",
-    "ageD": 1,
-    "views": 2,
-    "perDay": 1.9,
-    "v7": 2,
-    "v7src": "new",
-    "est7": null,
-    "mBest": null,
-    "pcBlog": null,
-    "indexed": null,
-    "comments": 0,
-    "grade": "mid"
-   },
-   {
-    "logNo": "224524680567",
-    "no": 80,
-    "title": "옷장 깊이 500과 600, 옷걸이 어깨와 문 안쪽부터 재요",
-    "game": "가구",
-    "keyword": "옷장 깊이",
+    "keyword": "플랜테리어",
     "ageD": 1,
     "views": 2,
     "perDay": 2,
@@ -4129,7 +4268,7 @@
     "mBest": null,
     "pcBlog": null,
     "indexed": null,
-    "comments": 0,
+    "comments": 2,
     "grade": "mid"
    },
    {
@@ -4138,7 +4277,7 @@
     "title": "방한커튼 효과 있을까, 틈까지 막아야 실내 2~3도 올라요",
     "game": "인테리어",
     "keyword": "방한커튼 효과",
-    "ageD": 55,
+    "ageD": 56,
     "views": 55,
     "perDay": 1,
     "v7": 1,
@@ -4156,7 +4295,7 @@
     "title": "이불 세탁 방법, 구스·솜·극세사 소재별로 달라요",
     "game": "살림",
     "keyword": "이불 세탁",
-    "ageD": 49,
+    "ageD": 50,
     "views": 40,
     "perDay": 0.8,
     "v7": 1,
@@ -4174,7 +4313,7 @@
     "title": "거실 러그 사이즈 고르는 법, 소파보다 길게 깔면 돼요",
     "game": "인테리어",
     "keyword": "러그 사이즈",
-    "ageD": 48,
+    "ageD": 49,
     "views": 54,
     "perDay": 1.1,
     "v7": 1,
@@ -4192,9 +4331,9 @@
     "title": "창문 방풍비닐 설치, 창틀째 덮어야 외풍이 확 줄어요",
     "game": "인테리어",
     "keyword": "창문 방풍비닐",
-    "ageD": 43,
+    "ageD": 44,
     "views": 456,
-    "perDay": 10.7,
+    "perDay": 10.5,
     "v7": 1,
     "v7src": "log",
     "est7": null,
@@ -4210,9 +4349,9 @@
     "title": "크리스마스 트리 꾸미기, 전구부터 감으면 순서가 쉬워요",
     "game": "인테리어",
     "keyword": "크리스마스 트리 꾸미기",
-    "ageD": 39,
+    "ageD": 40,
     "views": 30,
-    "perDay": 0.8,
+    "perDay": 0.7,
     "v7": 1,
     "v7src": "log",
     "est7": null,
@@ -4228,8 +4367,26 @@
     "title": "실리콘 곰팡이 제거, 락스 희석액은 15분 두고 헹구면 돼요",
     "game": "살림",
     "keyword": "실리콘 곰팡이 제거",
-    "ageD": 39,
+    "ageD": 40,
     "views": 39,
+    "perDay": 1,
+    "v7": 1,
+    "v7src": "log",
+    "est7": null,
+    "mBest": null,
+    "pcBlog": null,
+    "indexed": null,
+    "comments": 0,
+    "grade": "mid"
+   },
+   {
+    "logNo": "224478728636",
+    "no": 38,
+    "title": "김장매트 사이즈 고르는 법, 배추 포기 수로 지름을 정해요",
+    "game": "살림",
+    "keyword": "김장매트",
+    "ageD": 37,
+    "views": 35,
     "perDay": 1,
     "v7": 1,
     "v7src": "log",
@@ -4246,7 +4403,7 @@
     "title": "에어프라이어 청소, 바스켓은 식힌 뒤 세제물에 10분 불리면 돼요",
     "game": "살림",
     "keyword": "에어프라이어 청소",
-    "ageD": 25,
+    "ageD": 26,
     "views": 4,
     "perDay": 0.2,
     "v7": 1,
@@ -4259,14 +4416,14 @@
     "grade": "mid"
    },
    {
-    "logNo": "224492650213",
-    "no": 61,
-    "title": "수납장 고르는 법, 깊이와 틈새 폭부터 재면 실패가 줄어요",
-    "game": "가구",
-    "keyword": "수납장",
-    "ageD": 24,
-    "views": 15,
-    "perDay": 0.6,
+    "logNo": "224519857881",
+    "no": 67,
+    "title": "가열식 가습기 고르는 법, 물통보다 먼저 볼 세 가지",
+    "game": "살림",
+    "keyword": "가열식 가습기 (구매형)",
+    "ageD": 8,
+    "views": 1,
+    "perDay": 0.1,
     "v7": 1,
     "v7src": "log",
     "est7": null,
@@ -4282,6 +4439,24 @@
     "title": "식기세척기 청소, 필터는 3단계로 헹구고 잠금까지 봐요",
     "game": "살림",
     "keyword": "식기세척기 청소",
+    "ageD": 7,
+    "views": 1,
+    "perDay": 0.1,
+    "v7": 1,
+    "v7src": "avg",
+    "est7": null,
+    "mBest": null,
+    "pcBlog": null,
+    "indexed": null,
+    "comments": 0,
+    "grade": "mid"
+   },
+   {
+    "logNo": "224519865422",
+    "no": 71,
+    "title": "욕실 인테리어, 건식과 습식은 물길 2개를 나눠 봐요",
+    "game": "인테리어",
+    "keyword": "욕실 인테리어",
     "ageD": 6,
     "views": 1,
     "perDay": 0.2,
@@ -4291,15 +4466,15 @@
     "mBest": null,
     "pcBlog": null,
     "indexed": null,
-    "comments": 0,
+    "comments": 1,
     "grade": "mid"
    },
    {
-    "logNo": "224519868035",
-    "no": 73,
-    "title": "현관 매트 두께, 문 아래 틈과 젖은 신발 자리부터 재요",
+    "logNo": "224519870623",
+    "no": 75,
+    "title": "침실 인테리어, 이불 한 장 그대로 두고 색과 질감 맞추기",
     "game": "인테리어",
-    "keyword": "현관 매트",
+    "keyword": "침실 인테리어",
     "ageD": 4,
     "views": 1,
     "perDay": 0.2,
@@ -4309,7 +4484,7 @@
     "mBest": null,
     "pcBlog": null,
     "indexed": null,
-    "comments": 0,
+    "comments": 1,
     "grade": "mid"
    },
    {
@@ -4318,7 +4493,7 @@
     "title": "소파 사이즈 고르는 법, 테이블까지 45cm 남기면 편해요",
     "game": "가구",
     "keyword": "소파 사이즈 고르는 법",
-    "ageD": 54,
+    "ageD": 55,
     "views": 60,
     "perDay": 1.1,
     "v7": 0,
@@ -4336,7 +4511,7 @@
     "title": "결로 현상 원인과 막는 법, 습도 50% 아래만 지켜도 줄어요",
     "game": "인테리어",
     "keyword": "결로 현상",
-    "ageD": 53,
+    "ageD": 54,
     "views": 19,
     "perDay": 0.4,
     "v7": 0,
@@ -4354,7 +4529,7 @@
     "title": "옷정리 방법 4단계, 계절 옷 정리는 세탁부터 시작해요",
     "game": "살림",
     "keyword": "계절 옷 정리",
-    "ageD": 53,
+    "ageD": 54,
     "views": 13,
     "perDay": 0.2,
     "v7": 0,
@@ -4372,7 +4547,7 @@
     "title": "겨울 창문 뽁뽁이 붙이는 법, 창틀까지 덮으면 열손실 30% 줄어요",
     "game": "인테리어",
     "keyword": "뽁뽁이 붙이는 법",
-    "ageD": 52,
+    "ageD": 53,
     "views": 40,
     "perDay": 0.8,
     "v7": 0,
@@ -4390,7 +4565,7 @@
     "title": "냉장고 정리 방법 5단계, 70%만 채워도 냉기가 잘 돌아요",
     "game": "살림",
     "keyword": "냉장고 정리",
-    "ageD": 51,
+    "ageD": 52,
     "views": 7,
     "perDay": 0.1,
     "v7": 0,
@@ -4408,7 +4583,7 @@
     "title": "벽지 곰팡이 제거 방법, 닦을지 도배할지 1㎡가 기준이에요",
     "game": "인테리어",
     "keyword": "벽지 곰팡이 제거",
-    "ageD": 48,
+    "ageD": 49,
     "views": 29,
     "perDay": 0.6,
     "v7": 0,
@@ -4426,7 +4601,7 @@
     "title": "이사 준비 체크리스트, 2주 전부터 날짜별로 정리했어요",
     "game": "살림",
     "keyword": "이사 준비 체크리스트",
-    "ageD": 47,
+    "ageD": 48,
     "views": 103,
     "perDay": 2.2,
     "v7": 0,
@@ -4444,9 +4619,9 @@
     "title": "거실 간접조명 셀프 설치, 색온도 3000K부터 정하면 쉬워요",
     "game": "인테리어",
     "keyword": "거실 간접조명",
-    "ageD": 44,
+    "ageD": 45,
     "views": 95,
-    "perDay": 2.2,
+    "perDay": 2.1,
     "v7": 0,
     "v7src": "log",
     "est7": null,
@@ -4462,9 +4637,9 @@
     "title": "가습기 청소 방법, 물은 매일 갈고 진동자는 2일마다 닦아요",
     "game": "살림",
     "keyword": "가습기 청소",
-    "ageD": 44,
+    "ageD": 45,
     "views": 20,
-    "perDay": 0.5,
+    "perDay": 0.4,
     "v7": 0,
     "v7src": "log",
     "est7": null,
@@ -4480,7 +4655,7 @@
     "title": "패딩 세탁법, 드라이보다 중성세제 물세탁이 맞아요",
     "game": "살림",
     "keyword": "패딩 세탁법",
-    "ageD": 42,
+    "ageD": 43,
     "views": 18,
     "perDay": 0.4,
     "v7": 0,
@@ -4498,9 +4673,9 @@
     "title": "전기장판 세탁 방법, 세탁 횟수 5회 미만인 제품도 있어요",
     "game": "살림",
     "keyword": "전기장판 세탁",
-    "ageD": 41,
+    "ageD": 42,
     "views": 27,
-    "perDay": 0.7,
+    "perDay": 0.6,
     "v7": 0,
     "v7src": "log",
     "est7": null,
@@ -4516,7 +4691,7 @@
     "title": "드레스룸 행거 고르는 법, 가장 긴 옷 길이로 봉 높이를 정해요",
     "game": "가구",
     "keyword": "드레스룸 행거",
-    "ageD": 40,
+    "ageD": 41,
     "views": 35,
     "perDay": 0.9,
     "v7": 0,
@@ -4534,27 +4709,9 @@
     "title": "크리스마스 소품 배치, 트리 없이 리스·가랜드 3가지로 꾸며요",
     "game": "인테리어",
     "keyword": "크리스마스 소품",
-    "ageD": 38,
+    "ageD": 39,
     "views": 73,
     "perDay": 1.9,
-    "v7": 0,
-    "v7src": "log",
-    "est7": null,
-    "mBest": null,
-    "pcBlog": null,
-    "indexed": null,
-    "comments": 0,
-    "grade": "low"
-   },
-   {
-    "logNo": "224478728636",
-    "no": 38,
-    "title": "김장매트 사이즈 고르는 법, 배추 포기 수로 지름을 정해요",
-    "game": "살림",
-    "keyword": "김장매트",
-    "ageD": 36,
-    "views": 34,
-    "perDay": 1,
     "v7": 0,
     "v7src": "log",
     "est7": null,
@@ -4570,7 +4727,7 @@
     "title": "크리스마스 조명 고르는 법, 전원 방식 4가지부터 정하면 쉬워요",
     "game": "인테리어",
     "keyword": "크리스마스 조명",
-    "ageD": 35,
+    "ageD": 36,
     "views": 22,
     "perDay": 0.6,
     "v7": 0,
@@ -4588,7 +4745,7 @@
     "title": "아기침대 고르는 법, 난간 간격 45~65mm부터 확인해요",
     "game": "가구",
     "keyword": "아기침대",
-    "ageD": 35,
+    "ageD": 36,
     "views": 17,
     "perDay": 0.5,
     "v7": 0,
@@ -4606,7 +4763,7 @@
     "title": "전자레인지 청소법, 물 넣고 2~3분 돌리면 찌든 때가 불어요",
     "game": "살림",
     "keyword": "전자레인지 청소",
-    "ageD": 33,
+    "ageD": 34,
     "views": 20,
     "perDay": 0.6,
     "v7": 0,
@@ -4624,7 +4781,7 @@
     "title": "주방후드 청소, 필터는 미지근한 세제물에 10분 불리면 돼요",
     "game": "살림",
     "keyword": "주방후드 청소",
-    "ageD": 30,
+    "ageD": 31,
     "views": 21,
     "perDay": 0.7,
     "v7": 0,
@@ -4642,7 +4799,7 @@
     "title": "싱크대 배수구 청소, 거름망은 매일 비우고 트랩은 주 1번 닦아요",
     "game": "살림",
     "keyword": "싱크대 배수구 청소",
-    "ageD": 22,
+    "ageD": 23,
     "views": 6,
     "perDay": 0.3,
     "v7": 0,
@@ -4660,9 +4817,9 @@
     "title": "온수매트 탄소매트 비교, 관리법과 놓을 자리 2가지로 골라요",
     "game": "살림",
     "keyword": "온수매트 탄소매트 비교 (구매형)",
-    "ageD": 21,
+    "ageD": 22,
     "views": 14,
-    "perDay": 0.7,
+    "perDay": 0.6,
     "v7": 0,
     "v7src": "log",
     "est7": null,
@@ -4671,60 +4828,6 @@
     "indexed": null,
     "comments": 0,
     "grade": "low"
-   },
-   {
-    "logNo": "224519857881",
-    "no": 67,
-    "title": "가열식 가습기 고르는 법, 물통보다 먼저 볼 세 가지",
-    "game": "살림",
-    "keyword": "가열식 가습기 (구매형)",
-    "ageD": 7,
-    "views": 0,
-    "perDay": 0,
-    "v7": 0,
-    "v7src": "log",
-    "est7": null,
-    "mBest": null,
-    "pcBlog": null,
-    "indexed": null,
-    "comments": 0,
-    "grade": "mid"
-   },
-   {
-    "logNo": "224519865422",
-    "no": 71,
-    "title": "욕실 인테리어, 건식과 습식은 물길 2개를 나눠 봐요",
-    "game": "인테리어",
-    "keyword": "욕실 인테리어",
-    "ageD": 5,
-    "views": 0,
-    "perDay": 0,
-    "v7": 0,
-    "v7src": "new",
-    "est7": null,
-    "mBest": null,
-    "pcBlog": null,
-    "indexed": null,
-    "comments": 0,
-    "grade": "mid"
-   },
-   {
-    "logNo": "224519870623",
-    "no": 75,
-    "title": "침실 인테리어, 이불 한 장 그대로 두고 색과 질감 맞추기",
-    "game": "인테리어",
-    "keyword": "침실 인테리어",
-    "ageD": 3,
-    "views": 0,
-    "perDay": 0,
-    "v7": 0,
-    "v7src": "new",
-    "est7": null,
-    "mBest": null,
-    "pcBlog": null,
-    "indexed": null,
-    "comments": 0,
-    "grade": "mid"
    },
    {
     "logNo": "224524681638",
@@ -4743,13 +4846,31 @@
     "indexed": null,
     "comments": 0,
     "grade": "mid"
+   },
+   {
+    "logNo": "224524683805",
+    "no": 83,
+    "title": "식탁 벤치 길이, 상판보다 다리 안쪽 두 곳을 먼저 재요",
+    "game": "가구",
+    "keyword": "식탁 벤치",
+    "ageD": 1,
+    "views": 0,
+    "perDay": 0,
+    "v7": 0,
+    "v7src": "new",
+    "est7": null,
+    "mBest": null,
+    "pcBlog": null,
+    "indexed": null,
+    "comments": 0,
+    "grade": "mid"
    }
   ],
   "counts": {
-   "top": 16,
-   "low": 20,
+   "top": 17,
+   "low": 19,
    "noindex": 0,
-   "mid": 45
+   "mid": 47
   }
  },
  "kw": {
@@ -4824,8 +4945,8 @@
   {
    "level": "warn",
    "type": "comment",
-   "title": "미답변 댓글 2건",
-   "text": "제이든맘: 침대 옆에 50cm만 띄워도 방이 훨씬 넓어 보이겠어요. 옷장 앞 공간  / blandkorea12: 안녕하세요! 최근에 네이버 AI 브리핑에서 두 개의 키워드로 언급되셨더라",
+   "title": "미답변 댓글 9건",
+   "text": "아란이: 해 지고 커튼 닫을 때 화분 잎이 유리 쪽으로 기울어 있던 장면, 저희  / chung311: 화분 위치를 낮의 햇빛만이 아니라 밤에 커튼을 닫았을 때까지 살펴보라는 ",
    "action": {
     "label": "답글 요청",
     "preset": 1
